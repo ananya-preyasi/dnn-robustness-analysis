@@ -1,0 +1,11 @@
+{
+ "k": 5,
+ "subset": [
+  "motion_blur",
+  "shot_noise",
+  "glass_blur",
+  "frost",
+  "impulse_noise"
+ ],
+ "mean_spearman": 0.9606060606060605
+}

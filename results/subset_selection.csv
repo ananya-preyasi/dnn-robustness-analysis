@@ -1,0 +1,16 @@
+k,added,family,mean_spearman_vs_all15
+1,motion_blur,blur,0.739077997331436
+2,shot_noise,noise,0.9136363636363636
+3,glass_blur,blur,0.9272727272727272
+4,frost,weather,0.9272727272727272
+5,impulse_noise,noise,0.9606060606060605
+6,zoom_blur,blur,0.9712121212121212
+7,fog,weather,0.9757575757575756
+8,gaussian_noise,noise,0.9787878787878787
+9,jpeg_compression,digital,0.9787878787878787
+10,defocus_blur,blur,0.9742424242424241
+11,brightness,weather,0.9863636363636363
+12,elastic_transform,digital,0.9893939393939393
+13,contrast,digital,0.9924242424242423
+14,pixelate,digital,0.9969696969696968
+15,snow,weather,0.9999999999999999

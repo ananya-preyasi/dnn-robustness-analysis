@@ -1,0 +1,38 @@
+{
+ "cifar10": {
+  "vgg": {
+   "clean": 9,
+   "corrupt_all": 9
+  },
+  "resnet": {
+   "clean": 7,
+   "corrupt_all": 2
+  },
+  "convnext": {
+   "clean": 9,
+   "corrupt_all": 9
+  },
+  "vit": {
+   "clean": 9,
+   "corrupt_all": 10
+  }
+ },
+ "fmnist": {
+  "vgg": {
+   "clean": 5,
+   "corrupt_all": 6
+  },
+  "resnet": {
+   "clean": 3,
+   "corrupt_all": 1
+  },
+  "convnext": {
+   "clean": 10,
+   "corrupt_all": 7
+  },
+  "vit": {
+   "clean": 9,
+   "corrupt_all": 6
+  }
+ }
+}
